@@ -519,6 +519,19 @@ button.kc:hover{border-color:var(--accent)}
 .shopbar.set{padding:6px 8px 6px 18px}
 .shopbar .linkbtn{flex:none;min-height:38px;padding:0 10px}
 @media (max-width:720px){.shopbar{padding:10px 10px 10px 14px}.shopbar .sb-d{display:none}.shopbar b{font-size:14px}}
+/* ---------- 내 가게: 제목 아래 작은 알약 버튼 ---------- */
+.shoppill{display:flex;justify-content:center;margin-top:12px}
+.sp-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;max-width:100%;padding:0 16px 0 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);font:inherit;font-size:14px;cursor:pointer;box-shadow:0 1px 2px rgb(0 0 0/.04)}
+.sp-btn svg{color:var(--accent);flex:none}
+.sp-btn b{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.sp-btn .sp-h{color:var(--muted);font-size:13px;white-space:nowrap}
+.sp-btn .sp-h::before{content:"·";margin-right:6px}
+.sp-btn .sp-l{font-size:12px;font-weight:700;color:var(--accent);white-space:nowrap}
+.sp-btn .sp-e{font-size:13px;font-weight:600;color:var(--accent);white-space:nowrap;margin-left:2px}
+.sp-btn:hover{border-color:var(--accent)}
+.shoppill:not(.set) .sp-btn{background:var(--accent-soft);border-color:transparent}
+.shoppill:not(.set) .sp-btn b{color:var(--accent)}
+@media (max-width:480px){.sp-btn .sp-h{display:none}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -538,9 +551,8 @@ button.kc:hover{border-color:var(--accent)}
     <header class="head">
       <span class="eyebrow">지금 접수 중인 공고 · 매일 갱신</span>
       <h1>소상공인 지원사업</h1>
+      <div class="shoppill" id="shopBar"></div>
     </header>
-
-    <div class="shopbar" id="shopBar"></div>
 
     <div class="tiles" role="group" aria-label="모아 보기" id="tiles"></div>
 
@@ -904,12 +916,13 @@ function profileText(){
 }
 function renderShopBar(){
   const el=document.getElementById("shopBar");
+  const pin=`<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>`;
   if(hasProfile()){
-    el.className="shopbar set";
-    el.innerHTML=`<div><span class="sb-l">내 가게</span><b>${esc(profileText())}</b></div><button type="button" class="linkbtn" id="editShop">변경</button>`;
+    el.className="shoppill set";
+    el.innerHTML=`<button type="button" class="sp-btn" id="editShop" aria-label="내 가게 설정 변경">${pin}<span class="sp-l">내 가게</span><b>${esc(profileText())}</b><span class="sp-e">변경</span></button>`;
   }else{
-    el.className="shopbar";
-    el.innerHTML=`<div><b>내 가게에 맞는 공고만 골라 보세요</b><span class="sb-d">지역·업종·직원 수를 한 번만 고르면 돼요.</span></div><button type="button" class="btn sm" id="editShop">내 가게 설정</button>`;
+    el.className="shoppill";
+    el.innerHTML=`<button type="button" class="sp-btn" id="editShop">${pin}<b>내 가게 설정하기</b><span class="sp-h">맞는 공고만 보기</span></button>`;
   }
   document.getElementById("editShop").addEventListener("click",openShop);
 }

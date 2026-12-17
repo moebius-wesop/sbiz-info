@@ -12,8 +12,8 @@
   --bg:#F7F7FB; --surface:#FFFFFF; --surface-2:#F1F1F5; --line:#E5E5EC; --fg:#111111; --muted:#505050;
   --accent:#3274FA; --accent-soft:#EBF2FF; --hot:#DC0000; --hot-soft:#FDECEC;
   --warn:#A86F00; --warn-soft:#FFF4DB; --off:#767676; --off-soft:#F1F1F5;
-  --up:#DC0000; --down:#038A10; --track:#F1F1F5;
-  --trad:#3274FA; --mart:#038A10; --save:#3274FA; --trad-fg:#3274FA;
+  --up:#E5383B; --down:#1F6FEB; --track:#F1F1F5;
+  --trad:#3274FA; --mart:#24324F; --save:#3274FA; --trad-fg:#3274FA;
   --card-border:transparent;
   --r-card:20px; --r-btn:10px; --r-field:8px; --r-chip:4px; --r-tab:10px;
   --font-body:"Pretendard",-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
@@ -24,8 +24,8 @@
   --bg:#0F1013; --surface:#1A1B20; --surface-2:#24262C; --line:#2E3038; --fg:#F2F3F5; --muted:#A3A6B0;
   --accent:#5B8FFF; --accent-soft:#1B2A4A; --hot:#FF6B6B; --hot-soft:#3A1E1E;
   --warn:#FFC24D; --warn-soft:#3A2F14; --off:#8A8D97; --off-soft:#24262C;
-  --up:#FF6B6B; --down:#3DD455; --track:#24262C;
-  --trad:#3B6FE0; --mart:#1E7F36; --save:#3B6FE0; --trad-fg:#8FB0FF;
+  --up:#FF6B6B; --down:#6EA8FF; --track:#24262C;
+  --trad:#3B6FE0; --mart:#33415F; --save:#3B6FE0; --trad-fg:#8FB0FF;
   --card-border:#2A2C33; color-scheme:dark}
 :root[data-ui="light"]{color-scheme:light}
 *{box-sizing:border-box}
@@ -483,11 +483,11 @@ button.kc:hover{border-color:var(--accent)}
 .sharebtn:hover{filter:brightness(1.06)}
 @media (max-width:480px){.themebtn .tl{display:none}.topbar .brand{font-size:12px}}
 .sharecta{margin-top:40px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--accent-soft);border-radius:var(--r-card);padding:20px 24px}
-.sharecta div{display:grid;gap:4px}
+.sharecta div{display:grid;gap:4px;flex:1 1 auto;min-width:0}
 .sharecta b{font-size:17px;color:var(--fg)}
 .sharecta span{font-size:14px;color:var(--muted)}
-.sharecta-btn{flex:none;background:var(--accent)!important;color:#fff!important;border:0;min-width:120px;height:48px;font-size:16px;cursor:pointer}
-@media (max-width:720px){.sharecta{flex-direction:column;align-items:stretch;padding:18px 16px}.sharecta-btn{width:100%}}
+.sharecta .sharecta-btn{flex:0 0 auto;width:auto;display:inline-flex;align-items:center;justify-content:center;padding:0 24px;background:var(--accent)!important;color:#fff!important;border:0;min-width:120px;height:48px;font-size:16px;cursor:pointer}
+@media (max-width:720px){.sharecta{flex-direction:column;align-items:stretch;padding:18px 16px}.sharecta div{flex:none}.sharecta .sharecta-btn{width:100%}}
 .sharecta + .sitefooter{margin-top:28px}
 .sh-url{display:flex;gap:8px}
 .sh-url input{flex:1;min-width:0;font-size:14px;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-field);padding:10px 12px;color:var(--fg)}
@@ -687,7 +687,7 @@ button.kc:hover{border-color:var(--accent)}
         <div class="psec-head"><h2>내 식자재</h2><button type="button" class="fbtn" id="openItems">식자재 고르기</button></div>
         <p class="sub" id="watchSum"></p>
         <div class="kcards" id="kcards"></div>
-        <p class="sub">카드를 누르면 최근 4주 가격 흐름을 볼 수 있어요. 빨간색은 올라서 부담, 초록색은 내려서 유리하다는 뜻이에요.</p>
+        <p class="sub">카드를 누르면 최근 4주 가격 흐름을 볼 수 있어요. 빨간색은 올라서 부담, 파란색은 내려서 유리하다는 뜻이에요.</p>
       </section>
 
       <section class="psec" id="movers">
@@ -1199,7 +1199,7 @@ function renderPriceTable(){
       <td class="n">${won(r.today)}</td><td class="n">${won(r.week_ago)}</td>
       <td class="n ${pc(r.week_pct)}">${fp(r.week_pct)}</td><td class="n ${pc(r.year_pct)}">${fp(r.year_pct)}</td><td class="n ${pc(r.normal_pct)}">${fp(r.normal_pct)}</td></tr>`).join("");
   }
-  document.getElementById("pCount").textContent=`${pstate.market} ${rows.length}개 품목 · 빨간색은 가격 상승, 초록색은 가격 하락`;
+  document.getElementById("pCount").textContent=`${pstate.market} ${rows.length}개 품목 · 빨간색은 가격 상승, 파란색은 가격 하락`;
 }
 
 /* ================= 라우팅 ================= */

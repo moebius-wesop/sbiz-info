@@ -450,6 +450,23 @@ button.kc:hover{border-color:var(--accent)}
 }
 .bc-period{font-size:14px;color:var(--fg);font-variant-numeric:tabular-nums;display:flex;flex-wrap:wrap;gap:4px 8px}
 .bc-period span{font-size:12px;font-weight:600;color:var(--muted);align-self:center}
+/* ---------- 다듬기: 카드 하단 여백·마감 배지·상세 구역 ---------- */
+.bcard{padding-bottom:8px}
+@media (max-width:720px){.bcard{padding-bottom:6px}}
+.bcard .bc-foot{padding-top:2px}
+.more a{align-items:center}
+.more a span:first-child{min-width:0}
+.more .pill{flex:none;align-self:center}
+#detailView{--dsec-bg:var(--surface)}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 14px;margin-bottom:20px;border-radius:999px;background:var(--surface);border:1px solid var(--accent);color:var(--accent);font-size:15px;font-weight:700;text-decoration:none}
+.back:hover{background:var(--accent-soft);color:var(--accent)}
+.body .highlight{margin-bottom:16px}
+.body section.dsec{background:var(--dsec-bg);border:1px solid var(--card-border);border-radius:var(--r-card);padding:22px 24px;margin-bottom:16px}
+.body section.dsec h2{font-size:18px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.body section.dsec .quote{border-left-color:var(--accent)}
+.body .more a{background:var(--surface-2)}
+.body .disclaimer{border-top:0;padding:4px 4px 16px}
+@media (max-width:720px){.body section.dsec{padding:18px 16px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
@@ -894,7 +911,7 @@ function renderDetail(p){
   const s=status(p);
   const others=P.filter(x=>x.id!==p.id&&status(x).open).slice(0,3);
   document.getElementById("detailView").innerHTML=`
-  <a class="back" href="#support">← 지원사업 목록</a>
+  <a class="back" href="#support"><span aria-hidden="true">←</span> 지원사업 목록으로</a>
   <div class="dhead">
     <div class="org">${esc(p.org)}${p.ministry&&p.ministry!==p.org?" · "+esc(p.ministry):""}</div>
     <h1>${esc(p.title)}</h1>
@@ -903,7 +920,7 @@ function renderDetail(p){
   <div class="dgrid">
     <div class="body">
       <div class="highlight"><span class="eyebrow">하이라이트</span><p>${esc(p.highlight)}</p></div>
-      <section>
+      <section class="dsec">
         <h2>한눈에 보기</h2>
         <p class="quote">${esc(p.summary)}</p>
         <dl class="kv">
@@ -913,18 +930,18 @@ function renderDetail(p){
           <dt>사업장 규모</dt><dd><b>${sizeLabel(p)}</b><br><span style="color:var(--muted);font-size:14px">${esc(SIZE_NOTE[p.fit])}</span></dd>
         </dl>
       </section>
-      <section>
+      <section class="dsec">
         <h2>받을 수 있는 혜택</h2>
         <ul>${p.benefits.map(b=>`<li><b>${esc(b[0])}</b> — ${esc(b[1])}</li>`).join("")}</ul>
       </section>
-      <section>
+      <section class="dsec">
         <h2>우리 가게도 신청할 수 있을까요?</h2>
         <h3>기본 요건</h3>
         <ul>${p.must.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>
         <h3>신청 전 확인하세요</h3>
         <p class="note">${esc(p.caution)}</p>
       </section>
-      <section>
+      <section class="dsec">
         <h2>일정과 신청 방법</h2>
         <dl class="kv">
           <dt>접수 기간</dt><dd class="num">${period(p)}</dd>
@@ -932,12 +949,12 @@ function renderDetail(p){
           <dt>문의</dt><dd>${p.contact.map(c=>`<div>${esc(c)}</div>`).join("")}</dd>
         </dl>
       </section>
-      <section>
+      <section class="dsec">
         <h2>이런 사업장에 추천해요</h2>
         <ul>${p.recommend.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>
       </section>
       <p class="disclaimer">기업마당 공고의 사업개요를 바탕으로 정리했어요. 정리한 내용과 원문이 다르면 원문이 맞아요. 신청 전에 공고문 첨부파일에서 지원 자격과 제외 조건을 꼭 확인하세요.</p>
-      ${others.length?`<section><h2>함께 볼 만한 지원사업</h2><div class="more">${others.map(o=>`<a href="#${o.id}"><span>${esc(o.title)}</span><span class="pill ${status(o).k}">${status(o).label}</span></a>`).join("")}</div></section>`:""}
+      ${others.length?`<section class="dsec"><h2>함께 볼 만한 지원사업</h2><div class="more">${others.map(o=>`<a href="#${o.id}"><span>${esc(o.title)}</span><span class="pill ${status(o).k}">${status(o).label}</span></a>`).join("")}</div></section>`:""}
     </div>
     <aside class="side">
       <div class="top"><span class="pill ${s.k}">${s.label}</span><span class="num" style="font-size:14px">${p.end?fmt(p.end)+" 마감":"예산 소진 시"}</span></div>

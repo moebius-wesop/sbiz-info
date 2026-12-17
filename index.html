@@ -914,10 +914,11 @@ function activeFilters(){
   return a;
 }
 function renderKindBar(){
-  const base=pool().filter(p=>status(p).open||state.st!=="open");
+  /* 지금 고른 모아 보기·검색·조건을 그대로 적용하고, 지원 내용만 빼고 센다 */
+  const keep=state.aid;state.aid="";const base=filtered();state.aid=keep;
   const n=k=>base.filter(p=>kindOk(p,k)).length;
   document.getElementById("kindBar").innerHTML=`<span class="kb-l">어떤 지원이 필요하세요?</span><div class="kb-row">`
-    +[{k:""}].concat(KIND).map(x=>{const c=n(x.k);if(x.k&&!c)return"";const on=state.aid===x.k;
+    +[{k:""}].concat(KIND).map(x=>{const c=n(x.k);const on=state.aid===x.k;if(x.k&&!c&&!on)return"";
       return `<button type="button" class="kb${on?" on":""}" data-kind="${x.k}" aria-pressed="${on}">${x.k||"전체"}<b>${c}</b></button>`;}).join("")+`</div>`;
 }
 function renderList(){

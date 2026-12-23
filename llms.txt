@@ -1,0 +1,161 @@
+# 소상공인 지원·물가 안내
+
+> 소상공인·5인 미만 사업장을 위한 무료 정보 페이지. 지금 접수 중인 정부·지자체 소상공인 지원사업(정책자금, 비용 지원, 판로·홍보, 해외 진출, 컨설팅·교육 등)과 KAMIS 식자재 도·소매 시세를 매일 오전 9시에 정리한다. 주식회사 위솝(Wesop Co., Ltd.) 제작. 마지막 갱신 2026-12-23 11:00 (KST).
+
+## 주요 페이지
+- [메인: 지원사업·물가 한 페이지](https://moebius-wesop.github.io/sbiz-info/): 업종·지역·사업장 규모로 공고를 골라 보고 마감 임박 순으로 정렬
+- [오늘 식자재 시세 2026.12.23](https://moebius-wesop.github.io/sbiz-info/prices.html): 333개 품목 도·소매 가격, 1주 전·평년 대비, AI 인사이트
+- [사이트맵](https://moebius-wesop.github.io/sbiz-info/sitemap.xml)
+
+## 지금 접수 중인 소상공인 지원사업 (113건, 마감 임박 순)
+- [달서구 2026년 안심식당 신규업소 모집](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128417.html): 대구 달서구 · 신청 2026.12.14 ~ 2026.12.24 · 안심식당 지정표지판 + 달서맛나·네이버·카카오맵 노출
+- [청양군 청년창업공간 누구나가게 창업도전자 모집](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128405.html): 청양군 · 신청 2026.12.14 ~ 2026.12.24 · 창업공간 6개월 + 전기·수도 요금 + 홍보 지원
+- [포천시 2026년 하반기 2차 식품제조가공업소 HACCP 인증 수수료 지원](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128403.html): 포천시 · 신청 2026.12.11 ~ 2026.12.24 · HACCP 인증 수수료 20만원
+- [청주시 2027년 가족친화음식점 참여업소 모집](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128384.html): 청주시 서원구 · 신청 2026.12.03 ~ 2026.12.24 · 가족친화음식점 지정 + 홍보
+- [대덕구 2026년 4분기 착한가격업소 신규 모집](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128319.html): 대전 대덕구 · 신청 2026.12.04 ~ 2026.12.24 · 착한가격업소 표찰 + 홍보 + 운영물품·운영비 인센티브
+- [금산군 2026년 소상공인 노후시설 개선 사업](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128459.html): 충남 금산군 · 신청 2026.12.17 ~ 2026.12.24 · 간판·인테리어·시설 교체, 키오스크·POS·냉장고·냉난방기 등 사업비 50% (최대 500만원)
+- [2027년 KRISS 기술홈닥터 지원사업 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/kriss-tech-homedoctor-126930.html): 한국표준과학연구원 · 신청 2026.10.01 ~ 2026.12.25 · 현장 방문·비대면 기술 상담, 기술자문, KRISS 장비를 활용한 간단한 시험 무상 지원
+- [2027년 일본 도쿄 K-F&B 판로 정착 수출컨소시엄 참여기업 모집 (FOODEX JAPAN 2027 & 팝업스토어, 변경)](https://moebius-wesop.github.io/sbiz-info/p/foodex-japan-kfnb-128424.html): 진주바이오산업진흥원 · 신청 2026.12.15 ~ 2026.12.27 · FOODEX JAPAN 부스비 70%, 운송비(최대 1CBM), 통역비 50%, 팝업스토어·온라인 홍보
+- [2027년 중국 상하이 화동권 프리미엄 소비재 글로벌 판로개척 수출컨소시엄 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/shanghai-consumer-goods-128396.html): 전북특별자치도경제통상진흥원 · 신청 2026.12.14 ~ 2026.12.27 · 바이어 발굴비, 운송비 1CBM 100%, 부스·장치비 70% 이내, 통역비 50% 이내
+- [2026년 판판셀러 온라인쇼핑몰 통합관리시스템 지원](https://moebius-wesop.github.io/sbiz-info/p/panpan-seller-120474.html): 한국중소벤처기업유통원 · 신청 2026.04.07 ~ 2026.12.27 · 여러 온라인쇼핑몰의 상품·주문·문의·통계를 한 번에 처리하는 통합관리시스템
+- [2026년 베트남 호치민·하노이 K-뷰티 상담회 수출컨소시엄 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/jbba-vietnam-kbeauty-2026.html): 전북특별자치도경제통상진흥원 · 신청 2026.12.17 ~ 2026.12.27 · 바이어 발굴·매칭, 상담장 임차·장치비, 통역비, 상담용 샘플 운송비
+- [2027년 태국 방콕 호레카 전시회(THAIFEX-HOREC Asia) 한국관 참가 모집](https://moebius-wesop.github.io/sbiz-info/p/thaifex-horec-128407.html): 한국조리기계공업협동조합 · 신청 2026.12.15 ~ 2026.12.28 · 부스비 70%, 운송비 1CBM 100%, 통역비 일부, 공동 카탈로그
+- [2027년 대한민국 수산대전 참여 유통업체 모집](https://moebius-wesop.github.io/sbiz-info/p/seafood-sale-festival-128372.html): 한국수산회 · 신청 2026.12.11 ~ 2026.12.28 · 국산 수산물 판매 시 20% 내외 할인금액 지원
+- [2027년 신성장 분야 혁신기업 육성 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/new-growth-innovators-2027.html): 중소벤처기업진흥공단 · 신청 2026.12.07 ~ 2026.12.30 · 전문 컨설팅 + 사업화·금융·수출·인력·R&D·투자 지원사업 연계
+- [2027년 H-E-B Central Market 유통망 입점 지원 사업](https://moebius-wesop.github.io/sbiz-info/p/heb-central-market-128422.html): 한국농수산식품유통공사 · 신청 2026.12.15 ~ 2026.12.30 · 미국 H-E-B Central Market 1:1 상담 + 현지 유통망 행사 참가
+- [노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128490.html): 노원구 · 신청 2026.12.16 ~ 2026.12.30 · 카페 장비가 갖춰진 점포 입점, 시설 사용료 50% 감면, 기본형 간판 설치 50% 지원
+- [2027년 미국 Central Market(H-E-B) 입점 지원 사업](https://moebius-wesop.github.io/sbiz-info/p/central-market-heb.html): 대한무역투자진흥공사 · 신청 2026.12.01 ~ 2026.12.31 · 미국 H-E-B 바이어 상담·판촉 행사·정식 입점 지원
+- [부산시 소상공인 에너지바우처 (신청기간 연장)](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128377.html): 부산광역시 · 신청 2026.09.28 ~ 2026.12.31 · 동백전 정책지원금 20만원
+- [예천군 2027년 소상공인 경영안정 지원사업](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128355.html): 예천군 · 신청 2026.12.07 ~ 2026.12.31 · 시설개선 최대 1,500만원, 장비구입 최대 300만원
+- [광산구 2026년 임차 소상공인 카드수수료 지원사업](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128272.html): 광주 광산구 · 신청 2026.03.03 ~ 2026.12.31 · 2025년 카드매출액의 0.4%, 최대 30만원
+- [2027년 일본 도쿄 반려동물용품 전시회(INTERPETS) 한국관 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/interpets-tokyo-128416.html): 대한무역투자진흥공사 · 신청 2026.12.16 ~ 2026.12.31 · 부스 임차료·장치비 70% 이내, 운송비 1CBM 편도 100%, 디렉토리 제작비 100%
+- [소상공인 경영안정 바우처 지원사업 (수정 공고)](https://moebius-wesop.github.io/sbiz-info/p/sbiz-stability-voucher-128398.html): 소상공인시장진흥공단 · 신청 - ~ 2026.12.31 · 1개사당 25만원 한도 바우처 (공과금·4대 보험료·차량연료비·화재공제료)
+- [2027년 홍콩 춘계 보석박람회 한국관 참가업체 모집](https://moebius-wesop.github.io/sbiz-info/p/hongkong-jewellery-fair-128393.html): 한국주얼리산업협동조합연합회 · 신청 2026.12.14 ~ 2026.12.31 · 부스 임차료·장치비 60~70%(최대 9㎡), 디렉토리·홍보·통역비 일부
+- [2027년 서비스 BM 해외진출 지원사업 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/service-bm-overseas-128368.html): 대한무역투자진흥공사 · 신청 2026.12.14 ~ 2026.12.31 · 서비스기업 해외진출 단계별 맞춤 지원 + 해외마케팅
+- [대한상공회의소 무료 경영상담 지원사업](https://moebius-wesop.github.io/sbiz-info/p/korcham-free-consulting-126265.html): 대한상공회의소 코참경영상담센터 · 신청 2026.09.01 ~ 2026.12.31 · 인사·노무, 세무·회계, 법률, 무역·관세, 특허, 창업 분야 전문가 무료 상담
+- [2026년 산업재해예방시설자금 융자금 지원사업(수정)](https://moebius-wesop.github.io/sbiz-info/p/safety-facility-loan-125569.html): 한국산업안전보건공단 · 신청 2026.08.11 ~ 2026.12.31 · 위험 기계·기구·설비와 작업환경 개선 설비 비용 융자
+- [2026 디지털커머스 전문기관(소담스퀘어 in 전주) 소상공인 지원 프로그램](https://moebius-wesop.github.io/sbiz-info/p/sodam-square-jeonju-121478.html): 전주정보문화산업진흥원 · 신청 2026.04.29 ~ 2026.12.31 · AI 마케팅·숏폼·라이브커머스 교육, 상세페이지·홍보영상 제작, 온라인 입점, 스튜디오 지원
+- [2026년 지식재산 경영인증](https://moebius-wesop.github.io/sbiz-info/p/ip-management-cert-120566.html): 한국발명진흥회 · 신청 2026.04.01 ~ 2026.12.31 · 인증 기업에 특허 우선심사, 연차등록료 70% 감면, 방송광고비 70% 할인 등
+- [2026년 지식재산경영인증 멘토링](https://moebius-wesop.github.io/sbiz-info/p/ip-management-mentoring-120562.html): 한국발명진흥회 · 신청 2026.04.01 ~ 2026.12.31 · 지식재산경영 전문가 파견 컨설팅
+- [2026년 농식품 크라우드펀딩 지원사업](https://moebius-wesop.github.io/sbiz-info/p/agrifood-crowdfunding-119567.html): 농업정책보험금융원 · 신청 2026.02.03 ~ 2026.12.31 · 현장코칭·컨설팅, 크라우드펀딩 수수료(증권형·후원형), 후속 지원
+- [2026년 인재채움뱅크 대체인력 채용지원](https://moebius-wesop.github.io/sbiz-info/p/replacement-staff-119491.html): 주식회사국제커리어 · 신청 2026.03.16 ~ 2026.12.31 · 대체인력 매칭·알선 + 대체인력지원금(30인 미만 월 140만원)
+- [2026년 한국산업은행 온렌딩 대출](https://moebius-wesop.github.io/sbiz-info/p/kdb-onlending-119239.html): KDB산업은행 · 신청 2026.03.06 ~ 2026.12.31 · 시설자금(최장 10년)·운영자금(최장 3년)·리스자금(최대 5년) 장기 저금리 대출
+- [2026년 동반성장몰 지원사업](https://moebius-wesop.github.io/sbiz-info/p/dongban-mall-117696.html): 한국중소벤처기업유통원 · 신청 2026.01.05 ~ 2026.12.31 · 대기업·공공기관이 도입한 동반성장몰 입점, 월별 맞춤 기획전
+- [2026년 고용창출장려금 및 고용안정장려금](https://moebius-wesop.github.io/sbiz-info/p/employment-incentive-117059.html): 고용노동부 · 신청 2026.01.01 ~ 2026.12.31 · 일·가정 양립 환경개선, 정규직 전환, 워라밸일자리, 출산육아기 고용안정, 고용촉진 장려금
+- [영세개인사업자의 체납액 징수특례 제도](https://moebius-wesop.github.io/sbiz-info/p/tax-arrears-relief-092578.html): 국세청 · 신청 2020.01.01 ~ 2026.12.31 · 체납액 가산금·납부지연가산세 면제, 최대 5년 분납
+- [2027년 스마트공장 구축지원사업 모집](https://moebius-wesop.github.io/sbiz-info/p/smart-factory-2027.html): 중소기업기술정보진흥원 · 신청 2026.12.07 ~ 2027.01.06 · 스마트공장·제조AI·자율형공장 구축 지원
+- [2027년 이집트 카이로 뷰티 전시회(Egy Beauty Africa) 한국관 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/kotra-egy-beauty-2027.html): 대한무역투자진흥공사 · 신청 2026.12.21 ~ 2027.01.06 · 부스임차료·장치비 50~70% 이내, 운송비 1CBM 편도 100%
+- [2027년 전략작물(밀·가루쌀) 제품화 패키지 지원사업 사업자 모집](https://moebius-wesop.github.io/sbiz-info/p/at-strategic-crop-product-2027.html): 한국농수산식품유통공사 · 신청 2026.12.18 ~ 2027.01.06 · 국산밀·가루쌀 제품 개발에 드는 원료 구입, 연구개발, 포장재, 생산·판매, 홍보 비용
+- [2027년 한국식품산업클러스터진흥원 기능성표시식품 개발 기술지원사업](https://moebius-wesop.github.io/sbiz-info/p/foodpolis-functional-label-128387.html): 한국식품산업클러스터진흥원 · 신청 2026.12.14 ~ 2027.01.08 · 기능성표시식품 개발 원료 추천·시험분석·표시광고 자문 (기업별 최대 1,800만원)
+- [2027년 식품 기능성평가 지원 사업](https://moebius-wesop.github.io/sbiz-info/p/food-functional-evaluation-128369.html): 한국식품연구원 · 신청 2026.12.14 ~ 2027.01.08 · 국산 농축산물 유래 식품소재의 기능성 평가(표준화·동물시험·인체적용시험·원료 등록)
+- [2027년 독일 뒤셀도르프 뷰티 전시회 한국관 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/kotra-beauty-dusseldorf-2027.html): 대한무역투자진흥공사 · 신청 2026.12.21 ~ 2027.01.08 · 부스임차료·필수 부대비용·장치비 50~70% 이내, 운송비 1CBM 편도 100%
+- [2027년 수출지원기반활용사업 산업(패키지)바우처 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/motie-industry-voucher-2027.html): 대한무역투자진흥공사 · 신청 2026.12.21 ~ 2027.01.08 · 수출 서비스에 쓰는 바우처 발급 (발급한도 최대 2억원)
+- [2027년 수출지원기반활용사업 긴급대응바우처 1차 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/motie-emergency-voucher-1-2027.html): 대한무역투자진흥공사 · 신청 2026.12.21 ~ 2027.01.08 · 수출 서비스에 쓰는 바우처 발급 (발급한도 최대 1.5억원)
+- [2027년 이탈리아 볼로냐 반려동물용품 전시회(ZOOMARK) 한국관 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/kotra-zoomark-2027.html): 대한무역투자진흥공사 · 신청 2026.12.21 ~ 2027.01.08 · 부스임차료·장치비 70% 이내, 운송비 1CBM 편도 100%
+- [2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 기업관 모집](https://moebius-wesop.github.io/sbiz-info/p/seoul-fashion-week-trade-127941.html): 서울특별시 · 신청 2026.11.13 ~ 2027.01.12 · 서울패션위크 수주전시 공간 + 국내외 미디어 PR
+- [2027년 농산업 단체참가 해외박람회·시장개척단 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/agri-input-overseas-fair-2027.html): 한국농어촌공사 · 신청 2026.12.01 ~ 2027.01.14 · 해외 박람회 부스 비용, 시장개척단 항공권·현지 프로그램
+- [2027년 K-브랜드분쟁 대응전략 지원사업 사전신청제](https://moebius-wesop.github.io/sbiz-info/p/koipa-kbrand-dispute-pre-2027.html): 한국지식재산보호원 · 신청 2026.12.21 ~ 2027.01.20 · 해외 상표 무단선점 대응(개별대응) 건당 최대 4,000만원
+- [2027년 제조기반기업 공정자동화 구축 지원사업 (수정 공고)](https://moebius-wesop.github.io/sbiz-info/p/process-automation-128359.html): 한국생산기술연구원 · 신청 2026.12.14 ~ 2027.01.21 · 자동화 설비 신규 구축·고도화 비용 50% 이내(최대 9,500만원)
+- [2027년 로봇활용 제조혁신 지원사업](https://moebius-wesop.github.io/sbiz-info/p/robot-manufacturing-128358.html): 한국로봇산업진흥원 · 신청 2026.12.11 ~ 2027.01.21 · 로봇자동화시스템 도입 + 엔지니어링·안전 컨설팅 (사업비 50%, 최대 2.5억원)
+- [2027년 친환경 냉매사용기기 교체 지원사업](https://moebius-wesop.github.io/sbiz-info/p/keco-refrigerant-replace-2027.html): 한국환경공단 · 신청 2026.12.21 ~ 2027.01.22 · 친환경 냉매 기기 교체 비용의 70% (중소기업), 기기별 최대 10억원
+- [2026년 중소기업제품 전용판매장(면세장) 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/sme-dutyfree-shop-125997.html): 한국중소벤처기업유통원 · 신청 2026.09.01 ~ 2027.06.30 · 인천공항 정책면세점(판판듀티프리샵) 입점, 홍보·마케팅·인테리어·판매 공간과 인력 지원
+- [2026년 소상공인 정책자금 융자사업 (11월 변경 공고)](https://moebius-wesop.github.io/sbiz-info/p/sbiz-policy-fund.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 경영안정·성장기반 자금 융자, 홈플러스 피해 시 고정 2.5%
+- [2026년 중소기업 정책자금 융자계획 (11월 변경 공고)](https://moebius-wesop.github.io/sbiz-info/p/sme-policy-fund.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 직접·대리 대출, 투융자, 이차보전
+- [광명시 2026년 상권친화형 도시조성 소상공인 분야 지원 (변경)](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128395.html): 광명시 · 신청 - ~ 예산 소진 시 · 노포 브랜드화·환경개선, 메뉴개발 컨설팅, 장인대학 교육, 온라인 마케팅
+- [순천시 AI 맞춤형 비즈니스 솔루션 보급사업 참여 소상공인 모집](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128290.html): 순천시 · 신청 - ~ 예산 소진 시 · 경영지원 소프트웨어 1년 구독료 100%, 최대 30만원
+- [광진구 식품진흥기금 융자계획](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128289.html): 서울 광진구 · 신청 - ~ 예산 소진 시 · 시설개선자금 융자 1~2억원, 화장실 개선 2천만원
+- [경북 2026년 소상공인 상생보험(대출안심보험) 지원 (변경)](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128280.html): 경상북도경제진흥원 · 신청 - ~ 예산 소진 시 · 대출안심보험 보험료 전액 지원 (보장 500만원~1천만원)
+- [서귀포시 2026년 1인 여성 소상공인 출산급여 지원](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128268.html): 서귀포시 · 신청 - ~ 예산 소진 시 · 월 30만원씩 3개월, 최대 90만원
+- [김제시 2026년 착한가격업소 신규 지정 (상시)](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128199.html): 김제시 · 신청 - ~ 예산 소진 시 · 착한가격업소 지정·현판 + 인센티브 물품 약 110만원
+- [영종구 2026년 소상공인 특례보증 지원사업](https://moebius-wesop.github.io/sbiz-info/p/r-PBLN_000000000128129.html): 인천 영종구 · 신청 - ~ 예산 소진 시 · 시설개선 3천만원·경영자금 2천만원 보증대출 + 이자 2.5%p 3년 지원
+- [2027년 한국식품산업클러스터진흥원 기업지원시설·장비 활용 지원사업](https://moebius-wesop.github.io/sbiz-info/p/foodpolis-equipment-128390.html): 한국식품산업클러스터진흥원 · 신청 - ~ 예산 소진 시 · 국가식품클러스터 시험·분석 장비와 생산장비 활용 (기업별 최대 2천만원)
+- [2027년 한국식품산업클러스터진흥원 대체포장재 시험·실증검증 지원사업](https://moebius-wesop.github.io/sbiz-info/p/foodpolis-eco-packaging-128389.html): 한국식품산업클러스터진흥원 · 신청 - ~ 예산 소진 시 · 친환경 포장재 성능평가·유통 안전성 시험과 현장 적용 검증 (기업별 최대 2천만원)
+- [2027년 중소기업 수출지원사업 통합공고](https://moebius-wesop.github.io/sbiz-info/p/sme-export-integrated-128349.html): 중소벤처기업부 · 신청 - ~ 예산 소진 시 · 수출바우처·수출컨소시엄·온라인수출 등 중기부 수출지원사업 전체 안내 (소상공인: 글로벌 소상공인 육성, 해외 온라인 플랫폼 판로지원)
+- [2026년 IP담보대출연계 지식재산평가지원사업 (변경 공고)](https://moebius-wesop.github.io/sbiz-info/p/ip-loan-valuation-128343.html): 한국발명진흥회 · 신청 - ~ 예산 소진 시 · IP담보대출용 지식재산 가치평가 비용 50%
+- [2027년 스마트 제조혁신 지원사업 통합 공고](https://moebius-wesop.github.io/sbiz-info/p/smart-manufacturing-integrated-127589.html): 중소기업기술정보진흥원 · 신청 - ~ 예산 소진 시 · 스마트공장 구축, 로봇·공정자동화, 클라우드 솔루션, 제조DX 멘토단 등 안내
+- [2026년 3분기 민간-공공기관 협력 미활용 특허 무료 및 소액 나눔](https://moebius-wesop.github.io/sbiz-info/p/public-patent-sharing-126295.html): 한국발명진흥회 · 신청 - ~ 예산 소진 시 · 공공기관이 보유한 미활용 특허·실용신안을 무료 또는 소액으로 이전
+- [2026년 중소기업·근로자간 성과공유제 지원사업](https://moebius-wesop.github.io/sbiz-info/p/profit-sharing-126098.html): 한국경영혁신중소기업협회 · 신청 - ~ 예산 소진 시 · 성과공유기업 지정 시 정책자금 한도 우대, 성과급 10% 법인세(소득세) 공제 등
+- [2026년 디지털봉제클러스터맵 일감연계 샘플개발 지원](https://moebius-wesop.github.io/sbiz-info/p/digital-sewing-sample-126617.html): 한국섬유개발연구원 · 신청 - ~ 예산 소진 시 · 대구지역 패션제조기업을 활용한 샘플 제작비 최대 150만원(양산 연계 시 최대 200만원)
+- [2026년 2차 안전동행 지원사업(수정)](https://moebius-wesop.github.io/sbiz-info/p/safety-together-125567.html): 한국산업안전보건공단 · 신청 - ~ 예산 소진 시 · 대·중소기업 안전보건 격차완화, 원·하청 안전보건 상생 지원
+- [2026년 3차 안전일터 조성지원 사업(수정)](https://moebius-wesop.github.io/sbiz-info/p/safe-workplace-3-125563.html): 한국산업안전보건공단 · 신청 - ~ 예산 소진 시 · 제조·서비스업 고위험 개선, 스마트 안전장비, 소규모 특화 안전일터(떨어짐, 끼임·부딪힘) 지원
+- [2026년 기업승계 M&A 활성화를 위한 컨설팅 지원사업(변경)](https://moebius-wesop.github.io/sbiz-info/p/succession-mna-consulting-124966.html): 기술보증기금 · 신청 - ~ 예산 소진 시 · M&A로 회사를 넘기거나 인수하려는 중소기업에 기초·종합 컨설팅
+- [2026년 DX·AX 컨설팅 지원사업](https://moebius-wesop.github.io/sbiz-info/p/dx-ax-consulting-124841.html): 시흥산업진흥원 · 신청 - ~ 예산 소진 시 · MES, AI 예지보전 등 디지털전환 솔루션 도입·고도화 컨설팅, 기업당 최대 200만원
+- [2026년 K-푸드페어·국제식품박람회 비대면 홍보 참여기업 상시 모집](https://moebius-wesop.github.io/sbiz-info/p/kfood-fair-promo-124747.html): 한국농수산식품유통공사 · 신청 - ~ 예산 소진 시 · K-푸드페어·국제식품박람회 현장에서 홍보물 배포, 미디어 송출 등 비대면 홍보
+- [2026년 베트남 복합형 거점 물류센터(DC) 지원사업 이용업체 수시 모집](https://moebius-wesop.github.io/sbiz-info/p/vietnam-logistics-dc-124484.html): 한국농수산식품유통공사 · 신청 - ~ 예산 소진 시 · 베트남 물류센터 서비스 이용료 50~90% 지원(업체당 500만~5,000만원 배정)
+- [2026 디지털커머스 전문기관(소담스퀘어 in 전남) 지원사업](https://moebius-wesop.github.io/sbiz-info/p/sodam-square-jeonnam-123926.html): 전남정보문화산업진흥원 · 신청 - ~ 예산 소진 시 · 사진·상세페이지·숏폼 콘텐츠 제작, 라이브커머스 제작·송출, 남도장터 입점·기획전·할인 프로모션
+- [해외 K-푸드 전시·홍보 사업 참여 제품 모집](https://moebius-wesop.github.io/sbiz-info/p/overseas-kfood-showcase-123138.html): 한국농수산식품유통공사 · 신청 - ~ 예산 소진 시 · 해외 네트워크를 활용한 한국산 식품 전시·홍보, 위·모방품 구별법 홍보, 시음·시식 이벤트
+- [2026년 2차 일반 물류바우처 사업 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/logistics-voucher-2-122876.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 수출바우처로 국제운송료·보험료·샘플 운송료·국제특송 등 물류비 지원
+- [2026년 수출기업 맞춤형 조사 지원사업 추가 모집](https://moebius-wesop.github.io/sbiz-info/p/agrifood-export-research-122801.html): 한국농수산식품유통공사 · 신청 - ~ 예산 소진 시 · 시장분석형(Type A)·경쟁력분석형(Type B) 맞춤형 해외시장 조사 보고서
+- [2026년 콘텐츠 기업 노무 컨설팅](https://moebius-wesop.github.io/sbiz-info/p/kocca-labor-consulting-122428.html): 한국콘텐츠진흥원 · 신청 - ~ 예산 소진 시 · 기업별 노무 기초진단 + 맞춤형 노무 종합컨설팅(최대 5회 예정)
+- [2026년 영업비밀·기술 보호 컨설팅(변경)](https://moebius-wesop.github.io/sbiz-info/p/trade-secret-consulting-122147.html): 한국지식재산보호원 · 신청 - ~ 예산 소진 시 · 기초·심화 단계별 영업비밀·기술 보호 컨설팅
+- [2026년 중소사업자 개인정보 안전조치 모니터링 지원](https://moebius-wesop.github.io/sbiz-info/p/privacy-security-consulting-122104.html): 개인정보보호협회 · 신청 - ~ 예산 소진 시 · 개인정보 처리 환경 취약점 점검 + 보안 컨설팅·조치 지원
+- [2026년 조선일보 연계 중소기업 홍보·판매 지원](https://moebius-wesop.github.io/sbiz-info/p/chosun-promo-121799.html): 한국중소벤처기업유통원 · 신청 - ~ 예산 소진 시 · 제품 홍보 온라인 기사 보도 + 조선몰 입점
+- [2026년 TV홈쇼핑 및 데이터홈쇼핑 입점지원사업](https://moebius-wesop.github.io/sbiz-info/p/homeshopping-121480.html): 한국중소벤처기업유통원 · 신청 - ~ 예산 소진 시 · TV·데이터홈쇼핑 방송 제작·송출 + 홈쇼핑 입점상담회
+- [2026년 비즈니스지원단(현장클리닉)](https://moebius-wesop.github.io/sbiz-info/p/biz-clinic-121291.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 경영애로 전문상담 + 현장클리닉(3일 내외)
+- [2026년 수출패키징 지원사업](https://moebius-wesop.github.io/sbiz-info/p/seafood-export-packaging-121003.html): 한국수산회 · 신청 - ~ 예산 소진 시 · 수출용 포장재·부자재비, 기기렌탈비, 캐릭터 라이선스비, 포장 개발 컨설팅비
+- [2026년 소상공인 불공정거래 피해구제 지원](https://moebius-wesop.github.io/sbiz-info/p/unfair-trade-relief-120639.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 분쟁조정 또는 소송 대리인 선임 지원
+- [2026년 현장실습 훈련(시니어인턴십) 참여기업 모집(수정)](https://moebius-wesop.github.io/sbiz-info/p/senior-internship-120411.html): 한국노인인력개발원 · 신청 - ~ 예산 소진 시 · 만 60세 이상 신규 채용 시 1인당 최대 550만원 인건비 지원
+- [2026년 장애인기업 공공판로 컨설팅 지원사업](https://moebius-wesop.github.io/sbiz-info/p/disabled-public-procurement-120282.html): 장애인기업종합지원센터 · 신청 - ~ 예산 소진 시 · 공공입찰·MAS·이음장터·벤처나라·혁신장터 컨설팅
+- [2026년 우리동네 크라우드펀딩 지원사업](https://moebius-wesop.github.io/sbiz-info/p/local-crowdfunding-120174.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 대출형·증권형·리워드형·리워드형(상권) 크라우드펀딩 지원
+- [2026년 중소기업 기술분쟁 소송보험 지원사업](https://moebius-wesop.github.io/sbiz-info/p/tech-dispute-insurance-120170.html): 대중소기업농어업협력재단 · 신청 - ~ 예산 소진 시 · 기술분쟁 소송보험 가입 지원(국내·해외 보험상품 각 1개)
+- [2026년 소상공인 투자연계 지원사업 립스(LIPS)](https://moebius-wesop.github.io/sbiz-info/p/lips-120117.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 투자 연계 매칭융자 최대 5억원(LIPSⅠ), 사업화 지원 최대 2억원(LIPSⅡ)
+- [2026년 소상공인(법인사업자) 비즈플러스카드 지원사업](https://moebius-wesop.github.io/sbiz-info/p/bizplus-card-corp-119802.html): 신용보증재단중앙회 · 신청 - ~ 예산 소진 시 · 단기 운영자금용 카드 한도 최대 1,000만원
+- [2026년 소상공인(개인사업자) 비즈플러스카드 지원사업](https://moebius-wesop.github.io/sbiz-info/p/bizplus-card-individual-119801.html): 신용보증재단중앙회 · 신청 - ~ 예산 소진 시 · 단기 운영자금용 카드 한도 최대 1,000만원 + 연회비 면제·무이자 할부·캐시백
+- [2026년 소상공인 온라인판로 지원사업](https://moebius-wesop.github.io/sbiz-info/p/sbiz-online-sales-119739.html): 한국중소벤처기업유통원 · 신청 - ~ 예산 소진 시 · 상품개선·상세페이지·콘텐츠 제작, 쇼핑몰 판매, 라이브커머스, SNS 마케팅, 물류 등 메뉴판식 지원
+- [2026년 중소기업 승계자문 프로그램](https://moebius-wesop.github.io/sbiz-info/p/succession-advice-119131.html): 중소기업중앙회 · 신청 - ~ 예산 소진 시 · 가업승계 세무·법률 상담, 주식가치 평가, 세부담액 추정
+- [2026년 중소기업 기술침해 손해액 산정 지원사업](https://moebius-wesop.github.io/sbiz-info/p/tech-damage-calc-118974.html): 대중소기업농어업협력재단 · 신청 - ~ 예산 소진 시 · 기술침해 손해액 산정 수수료 50~90% 지원(법원 피해 확인 시 100%)
+- [2026년 중소기업 K-뷰티론 정책자금](https://moebius-wesop.github.io/sbiz-info/p/k-beauty-loan-118786.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 발주서당 1억5천만원 이내, 기업당 연 3억원 이내 융자
+- [2026년 근로자 휴가지원사업](https://moebius-wesop.github.io/sbiz-info/p/worker-vacation-118496.html): 한국관광공사 · 신청 - ~ 예산 소진 시 · 정부와 기업이 함께 근로자 국내여행 경비(휴가비) 지원
+- [2026년 장애인 창업 컨설팅지원](https://moebius-wesop.github.io/sbiz-info/p/disabled-startup-consult-118350.html): 장애인기업종합지원센터 · 신청 - ~ 예산 소진 시 · 창업 단계별 1:1 맞춤 컨설팅
+- [2026년 소스개발 및 생산지원 사업](https://moebius-wesop.github.io/sbiz-info/p/sauce-dev-118318.html): 한국식품산업클러스터진흥원 · 신청 - ~ 예산 소진 시 · 소스센터 장비사용 수수료 할인(기업별 누적 최대 2천만원)
+- [2026년 리스크안전망 구축 지원업체 모집](https://moebius-wesop.github.io/sbiz-info/p/seafood-risk-net-118210.html): 한국수산무역협회 · 신청 - ~ 예산 소진 시 · 단체·환변동·수출·수입보험, 신용보증 비용 90~100%, 업체당 최대 7천만원
+- [2026년 여성기업 육성사업](https://moebius-wesop.github.io/sbiz-info/p/women-biz-118204.html): 한국여성경제인협회 · 신청 - ~ 예산 소진 시 · 여성창업 보육·액셀러레이팅, 경영애로, 판로역량, 공공구매, 인력매칭 등
+- [2026년 기업인력애로센터 활용 취업지원 사업 구인기업 모집](https://moebius-wesop.github.io/sbiz-info/p/job-matching-center-118037.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 1:1 구인 컨설팅, 구인공고 작성·게시, 인재 추천·매칭
+- [2026년 1:1 무료 수출컨설팅(이동코트라)](https://moebius-wesop.github.io/sbiz-info/p/kotra-export-consult-117953.html): 대한무역투자진흥공사 · 신청 - ~ 예산 소진 시 · 수출전문위원 유선·방문 1:1 무료 컨설팅
+- [2026년 중소기업 마케팅지원사업 통합 공고](https://moebius-wesop.github.io/sbiz-info/p/sme-marketing-117928.html): 한국중소벤처기업유통원 · 신청 - ~ 예산 소진 시 · 온라인판로 종합지원, 팝업매장·기획전·구매상담회, 중소기업제품전용판매장 등
+- [2026년 시니어 취업지원(취업알선형) 참여기업 모집](https://moebius-wesop.github.io/sbiz-info/p/senior-job-match-117736.html): 한국노인인력개발원(에스테이트) · 신청 - ~ 예산 소진 시 · 만 60세 이상 무료 취업알선, 6개월 이상 고용 시 취업인센티브
+- [2026년 희망리턴패키지 원스톱폐업지원](https://moebius-wesop.github.io/sbiz-info/p/hope-return-closure-117676.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 사업정리 컨설팅, 점포 철거비, 법률자문, 채무조정
+- [2026년 희망리턴패키지 특화취업지원](https://moebius-wesop.github.io/sbiz-info/p/hope-return-job-117673.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 취업교육·심리회복 프로그램, 전직장려수당 최대 100만원
+- [2026년 중소기업 매출채권팩토링](https://moebius-wesop.github.io/sbiz-info/p/factoring-117563.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 매출채권 팩토링(판매기업 연 10억원 이내)
+- [2026년 소상공인 고용보험료 지원사업](https://moebius-wesop.github.io/sbiz-info/p/sbiz-employment-insurance-117022.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 자영업자 고용보험료 50~80% 환급, 최대 5년
+- [2026년 중소벤처기업부 소상공인 지원사업 통합 공고](https://moebius-wesop.github.io/sbiz-info/p/sbiz-integrated-117016.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 성장 지원, 소공인 특화, 디지털 역량강화, 경영부담 완화, 재기 지원 등
+- [2027년 벤처나라제품 지정 신청](https://moebius-wesop.github.io/sbiz-info/p/pps-venturenara-2027.html): 조달청 · 신청 - ~ 예산 소진 시 · 벤처나라제품 지정증서·인증마크, 홍보 카탈로그·온오프라인 홍보·상품 동영상
+- [2027년 중국 반려동물산업 수출컨소시엄(광저우 CIPS 전시회) 참가기업 모집](https://moebius-wesop.github.io/sbiz-info/p/pet-export-consortium-cips-2027.html): 한국펫산업수출협회 · 신청 - ~ 예산 소진 시 · 부스임차료·장치비 70%, 사전마케팅 70%, 현지마케팅·수출상담회, 운송비 1CBM 편도 100% 등
+
+## 지역별 공고 (요약)
+- [부천시 2027년 SXSW Expo(South by Southwest Expo 2027) 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128412): 경기 부천시 · 부천산업진흥원 · 2026.12.14 ~ 2026.12.24
+- [단양군 2026년 기업 정주여건 개선사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128382): 충북 단양군 · 단양군 · 2026.12.14 ~ 2026.12.24
+- [태백시 2027년 태백주도형 청년일자리사업 참여자](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128380): 강원 태백시 · 태백시 · 2026.12.14 ~ 2026.12.24
+- [옥천군 2026년 기업 정주여건 개선사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128367): 충북 옥천군 · 옥천군 · 2026.12.10 ~ 2026.12.24
+- [푸드테크 기반 기업 맞춤형 기술지원 프로그램 수혜기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128480): 제주 · 제주테크노파크 · 2026.12.18 ~ 2026.12.24
+- [2026년 AX 수준진단ㆍ컨설팅 수요기업 수시](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206): 충북 · 충북테크노파크 · 2026.11.30 ~ 2026.12.25
+- [2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338): 경남 · 경남테크노파크 · 2026.12.10 ~ 2026.12.28
+- [하동군 2027년 차ㆍ다기ㆍ다구 박람회 참가업체 부스비 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128469): 경남 하동군 · 농업기술센터 · 2026.12.18 ~ 2026.12.28
+- [2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483): 부산 · 부산정보산업진흥원 · 2026.12.15 ~ 2026.12.30
+- [경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437): 경북 경주시 · 경주시 · 2026.12.11 ~ 2026.12.31
+- [2027년 일본 동경 국제식품박람회 참가 지원 사업 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128457): 경남 · 경남무역 · 2026.12.21 ~ 2027.01.03
+- [동구 2027년 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128453): 대구 동구 · 동구 · 2026.12.17 ~ 2027.01.04
+- [부천시 2027년 제28회 국제금형 및 관련산업전 (INTERMOLD KOREA 2027) 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128312): 경기 부천시 · 부천산업진흥원 · 2026.12.08 ~ 2027.01.06
+- [2027년 전북 지역특화형(농ㆍ식품기업) 스마트공장 구축지원 사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128284): 전북 · 전북테크노파크 · 2026.12.07 ~ 2027.01.06
+- [2027년 석탄산업전환지역 창업활성화 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340): 강원 · 강원특별자치도경제진흥원 · 2026.12.10 ~ 2027.01.08
+- [2027년 태국 방콕 농수산식품 무역사절단 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128498): 경남 · 경남무역 · 2026.12.28 ~ 2027.01.10
+- [2026년 4차 뿌리산업 선도기업 육성사업 신규지원](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128341): 전남광주 · 전남테크노파크 · 2026.12.10 ~ 2027.01.13
+- [2027년 1차 서울어워드 우수제품](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128472): 서울 · 서울경제진흥원 · 2026.12.21 ~ 2027.01.15
+- [2026년 2차 디자인어워드(해외) 출품지원 참여기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128446): 강원 · 강원디자인진흥원 · 2026.12.14 ~ 2027.01.28
+- [남양주시 2027년 서울국제식품산업대전 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128461): 경기 남양주시 · 남양주시 · 2027.01.08 ~ 2027.02.28
+- [태백시 청년 창업자 DB 및 홍보 운영 참여 기업 모집 공고(태백청년센터)](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302): 강원 태백시 · 강원특별자치도경제진흥원 · 2026.12.07 ~ 2027.10.29
+- [정읍시 2026년 중소기업육성기금 지원계획 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128410): 전북 정읍시 · 정읍시 ·  ~ -
+- [2026년 신발기업 해외물류 바우처 지원사업 참여기업 모집 공고(제한완화)](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128273): 부산 · 부산테크노파크 ·  ~ -
+- [포항시 2026년 일자리 공감페이(Pay) 참여기업 모집 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128266): 경북 포항시 · 경상북도경제진흥원 ·  ~ -
+- [양평군 2026년 중소기업 온라인 플랫폼 마케팅 지원사업 매력양평몰 입점 기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128227): 경기 양평군 · 경기테크노파크 ·  ~ -
+- [횡성군 2026년 중소기업 특례보증 지원 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128216): 강원 횡성군 · 횡성군 ·  ~ -
+- [평택시 청년창업 특례보증 및 이차보전 지원 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208): 경기 평택시 · 경기신용보증재단 ·  ~ -
+- [구미시 2026년 매출채권보험료 지원사업 신청 접수](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128158): 경북 구미시 · 신용보증기금 ·  ~ -
+- [2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128124): 서울 · 서울경제진흥원 ·  ~ -
+- [양주시 2026년 중소기업 개발생산판로 맞춤형 지원사업 참가기업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128093): 경기 양주시 · 경기도경제과학진흥원 ·  ~ -
+- [인제군 2026년 개별기업 해외 특판행사 참가 지원사업 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128082): 강원 인제군 · 강원특별자치도경제진흥원 ·  ~ -
+- [2026년ㆍ2027년 동계관광 홍보마케팅 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128451): 강원 · 강원특별자치도경제진흥원 ·  ~ -
+
+## 출처
+- 기업마당(bizinfo.go.kr) 지원사업 공고
+- 한국농수산식품유통공사 KAMIS(kamis.or.kr) 일별 도·소매 가격, 주간 알뜰장보기

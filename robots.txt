@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moebius-wesop.github.io/sbiz-info/sitemap.xml

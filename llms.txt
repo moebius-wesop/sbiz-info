@@ -1,20 +1,13 @@
 # 소상공인 지원·물가 안내
 
-> 소상공인·5인 미만 사업장을 위한 무료 정보 페이지. 지금 접수 중인 정부·지자체 소상공인 지원사업(정책자금, 비용 지원, 판로·홍보, 해외 진출, 컨설팅·교육 등)과 KAMIS 식자재 도·소매 시세를 매일 오전 9시에 정리한다. 주식회사 위솝(Wesop Co., Ltd.) 제작. 마지막 갱신 2026-12-24 10:51 (KST).
+> 소상공인·5인 미만 사업장을 위한 무료 정보 페이지. 지금 접수 중인 정부·지자체 소상공인 지원사업(정책자금, 비용 지원, 판로·홍보, 해외 진출, 컨설팅·교육 등)과 KAMIS 식자재 도·소매 시세를 매일 오전 9시에 정리한다. 주식회사 위솝(Wesop Co., Ltd.) 제작. 마지막 갱신 2026-12-26 10:20 (KST).
 
 ## 주요 페이지
 - [메인: 지원사업·물가 한 페이지](https://sbiz.wesop.co.kr/): 업종·지역·사업장 규모로 공고를 골라 보고 마감 임박 순으로 정렬
-- [오늘 식자재 시세 2026.12.23](https://sbiz.wesop.co.kr/prices.html): 333개 품목 도·소매 가격, 1주 전·평년 대비, AI 인사이트
+- [오늘 식자재 시세 2026.12.24](https://sbiz.wesop.co.kr/prices.html): 330개 품목 도·소매 가격, 1주 전·평년 대비, AI 인사이트
 - [사이트맵](https://sbiz.wesop.co.kr/sitemap.xml)
 
-## 지금 접수 중인 소상공인 지원사업 (113건, 마감 임박 순)
-- [달서구 2026년 안심식당 신규업소 모집](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128417.html): 대구 달서구 · 신청 2026.12.14 ~ 2026.12.24 · 안심식당 지정표지판 + 달서맛나·네이버·카카오맵 노출
-- [청양군 청년창업공간 누구나가게 창업도전자 모집](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128405.html): 청양군 · 신청 2026.12.14 ~ 2026.12.24 · 창업공간 6개월 + 전기·수도 요금 + 홍보 지원
-- [포천시 2026년 하반기 2차 식품제조가공업소 HACCP 인증 수수료 지원](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128403.html): 포천시 · 신청 2026.12.11 ~ 2026.12.24 · HACCP 인증 수수료 20만원
-- [청주시 2027년 가족친화음식점 참여업소 모집](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128384.html): 청주시 서원구 · 신청 2026.12.03 ~ 2026.12.24 · 가족친화음식점 지정 + 홍보
-- [대덕구 2026년 4분기 착한가격업소 신규 모집](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128319.html): 대전 대덕구 · 신청 2026.12.04 ~ 2026.12.24 · 착한가격업소 표찰 + 홍보 + 운영물품·운영비 인센티브
-- [금산군 2026년 소상공인 노후시설 개선 사업](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128459.html): 충남 금산군 · 신청 2026.12.17 ~ 2026.12.24 · 간판·인테리어·시설 교체, 키오스크·POS·냉장고·냉난방기 등 사업비 50% (최대 500만원)
-- [2027년 KRISS 기술홈닥터 지원사업 참여기업 모집](https://sbiz.wesop.co.kr/p/kriss-tech-homedoctor-126930.html): 한국표준과학연구원 · 신청 2026.10.01 ~ 2026.12.25 · 현장 방문·비대면 기술 상담, 기술자문, KRISS 장비를 활용한 간단한 시험 무상 지원
+## 지금 접수 중인 소상공인 지원사업 (104건, 마감 임박 순)
 - [2027년 일본 도쿄 K-F&B 판로 정착 수출컨소시엄 참여기업 모집 (FOODEX JAPAN 2027 & 팝업스토어, 변경)](https://sbiz.wesop.co.kr/p/foodex-japan-kfnb-128424.html): 진주바이오산업진흥원 · 신청 2026.12.15 ~ 2026.12.27 · FOODEX JAPAN 부스비 70%, 운송비(최대 1CBM), 통역비 50%, 팝업스토어·온라인 홍보
 - [2027년 중국 상하이 화동권 프리미엄 소비재 글로벌 판로개척 수출컨소시엄 참여기업 모집](https://sbiz.wesop.co.kr/p/shanghai-consumer-goods-128396.html): 전북특별자치도경제통상진흥원 · 신청 2026.12.14 ~ 2026.12.27 · 바이어 발굴비, 운송비 1CBM 100%, 부스·장치비 70% 이내, 통역비 50% 이내
 - [2026년 판판셀러 온라인쇼핑몰 통합관리시스템 지원](https://sbiz.wesop.co.kr/p/panpan-seller-120474.html): 한국중소벤처기업유통원 · 신청 2026.04.07 ~ 2026.12.27 · 여러 온라인쇼핑몰의 상품·주문·문의·통계를 한 번에 처리하는 통합관리시스템
@@ -66,8 +59,6 @@
 - [광진구 식품진흥기금 융자계획](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128289.html): 서울 광진구 · 신청 - ~ 예산 소진 시 · 시설개선자금 융자 1~2억원, 화장실 개선 2천만원
 - [경북 2026년 소상공인 상생보험(대출안심보험) 지원 (변경)](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128280.html): 경상북도경제진흥원 · 신청 - ~ 예산 소진 시 · 대출안심보험 보험료 전액 지원 (보장 500만원~1천만원)
 - [서귀포시 2026년 1인 여성 소상공인 출산급여 지원](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128268.html): 서귀포시 · 신청 - ~ 예산 소진 시 · 월 30만원씩 3개월, 최대 90만원
-- [김제시 2026년 착한가격업소 신규 지정 (상시)](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128199.html): 김제시 · 신청 - ~ 예산 소진 시 · 착한가격업소 지정·현판 + 인센티브 물품 약 110만원
-- [영종구 2026년 소상공인 특례보증 지원사업](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128129.html): 인천 영종구 · 신청 - ~ 예산 소진 시 · 시설개선 3천만원·경영자금 2천만원 보증대출 + 이자 2.5%p 3년 지원
 - [2027년 한국식품산업클러스터진흥원 기업지원시설·장비 활용 지원사업](https://sbiz.wesop.co.kr/p/foodpolis-equipment-128390.html): 한국식품산업클러스터진흥원 · 신청 - ~ 예산 소진 시 · 국가식품클러스터 시험·분석 장비와 생산장비 활용 (기업별 최대 2천만원)
 - [2027년 한국식품산업클러스터진흥원 대체포장재 시험·실증검증 지원사업](https://sbiz.wesop.co.kr/p/foodpolis-eco-packaging-128389.html): 한국식품산업클러스터진흥원 · 신청 - ~ 예산 소진 시 · 친환경 포장재 성능평가·유통 안전성 시험과 현장 적용 검증 (기업별 최대 2천만원)
 - [2027년 중소기업 수출지원사업 통합공고](https://sbiz.wesop.co.kr/p/sme-export-integrated-128349.html): 중소벤처기업부 · 신청 - ~ 예산 소진 시 · 수출바우처·수출컨소시엄·온라인수출 등 중기부 수출지원사업 전체 안내 (소상공인: 글로벌 소상공인 육성, 해외 온라인 플랫폼 판로지원)
@@ -123,15 +114,10 @@
 - [2027년 중국 반려동물산업 수출컨소시엄(광저우 CIPS 전시회) 참가기업 모집](https://sbiz.wesop.co.kr/p/pet-export-consortium-cips-2027.html): 한국펫산업수출협회 · 신청 - ~ 예산 소진 시 · 부스임차료·장치비 70%, 사전마케팅 70%, 현지마케팅·수출상담회, 운송비 1CBM 편도 100% 등
 
 ## 지역별 공고 (요약)
-- [부천시 2027년 SXSW Expo(South by Southwest Expo 2027) 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128412): 경기 부천시 · 부천산업진흥원 · 2026.12.14 ~ 2026.12.24
-- [단양군 2026년 기업 정주여건 개선사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128382): 충북 단양군 · 단양군 · 2026.12.14 ~ 2026.12.24
-- [태백시 2027년 태백주도형 청년일자리사업 참여자](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128380): 강원 태백시 · 태백시 · 2026.12.14 ~ 2026.12.24
-- [옥천군 2026년 기업 정주여건 개선사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128367): 충북 옥천군 · 옥천군 · 2026.12.10 ~ 2026.12.24
-- [푸드테크 기반 기업 맞춤형 기술지원 프로그램 수혜기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128480): 제주 · 제주테크노파크 · 2026.12.18 ~ 2026.12.24
-- [2026년 AX 수준진단ㆍ컨설팅 수요기업 수시](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206): 충북 · 충북테크노파크 · 2026.11.30 ~ 2026.12.25
 - [2026년 5차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128338): 경남 · 경남테크노파크 · 2026.12.10 ~ 2026.12.28
 - [하동군 2027년 차ㆍ다기ㆍ다구 박람회 참가업체 부스비 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128469): 경남 하동군 · 농업기술센터 · 2026.12.18 ~ 2026.12.28
 - [인제군 2027년 캐나다 진출 지원사업 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128507): 강원 인제군 · 강원특별자치도경제진흥원 · 2026.12.21 ~ 2026.12.28
+- [2027년 중국(상하이) 시장개척단 참가기업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128527): 충남 · 충남경제진흥원 · 2026.12.23 ~ 2026.12.28
 - [2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483): 부산 · 부산정보산업진흥원 · 2026.12.15 ~ 2026.12.30
 - [경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437): 경북 경주시 · 경주시 · 2026.12.11 ~ 2026.12.31
 - [2027년 일본 동경 국제식품박람회 참가 지원 사업 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128457): 경남 · 경남무역 · 2026.12.21 ~ 2027.01.03
@@ -143,6 +129,7 @@
 - [여수시 2027년 제28차 세계대표자대회 및 수출상담회 기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128506): 전남광주 여수시 · 여수시 · 2026.12.22 ~ 2027.01.07
 - [2027년 석탄산업전환지역 창업활성화 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128340): 강원 · 강원특별자치도경제진흥원 · 2026.12.10 ~ 2027.01.08
 - [2027년 태국 방콕 농수산식품 무역사절단 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128498): 경남 · 경남무역 · 2026.12.28 ~ 2027.01.10
+- [2026년 전남농공단지 기업맞춤형 특화지원사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128524): 전남광주 · 전남테크노파크 · 2026.12.22 ~ 2027.01.12
 - [2026년 4차 뿌리산업 선도기업 육성사업 신규지원](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128341): 전남광주 · 전남테크노파크 · 2026.12.10 ~ 2027.01.13
 - [용인시 2027년 네덜란드 암스테르담 프라이빗 라벨 전시회(PLMA 2027) 용인특례시 단체관 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128510): 경기 용인시 · 용인시 · 2026.12.22 ~ 2027.01.13
 - [2027년 1차 서울어워드 우수제품](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128472): 서울 · 서울경제진흥원 · 2026.12.21 ~ 2027.01.15
@@ -157,8 +144,6 @@
 - [횡성군 2026년 중소기업 특례보증 지원 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128216): 강원 횡성군 · 횡성군 ·  ~ -
 - [평택시 청년창업 특례보증 및 이차보전 지원 변경](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208): 경기 평택시 · 경기신용보증재단 ·  ~ -
 - [구미시 2026년 매출채권보험료 지원사업 신청 접수](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128158): 경북 구미시 · 신용보증기금 ·  ~ -
-- [2026년 중동상황 대응 수출위기 극복 물류지원금 지원사업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128124): 서울 · 서울경제진흥원 ·  ~ -
-- [양주시 2026년 중소기업 개발생산판로 맞춤형 지원사업 참가기업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128093): 경기 양주시 · 경기도경제과학진흥원 ·  ~ -
 - [2026년ㆍ2027년 동계관광 홍보마케팅 지원사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128451): 강원 · 강원특별자치도경제진흥원 ·  ~ -
 - [군포시 2027년 중소기업 육성자금 지원계획](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128519): 경기 군포시 · 군포시 ·  ~ -
 

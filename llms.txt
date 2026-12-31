@@ -1,16 +1,13 @@
 # 소상공인 지원·물가 안내
 
-> 소상공인·5인 미만 사업장을 위한 무료 정보 페이지. 지금 접수 중인 정부·지자체 소상공인 지원사업(정책자금, 비용 지원, 판로·홍보, 해외 진출, 컨설팅·교육 등)과 KAMIS 식자재 도·소매 시세를 매일 오전 9시에 정리한다. 주식회사 위솝(Wesop Co., Ltd.) 제작. 마지막 갱신 2026-12-30 09:14 (KST).
+> 소상공인·5인 미만 사업장을 위한 무료 정보 페이지. 지금 접수 중인 정부·지자체 소상공인 지원사업(정책자금, 비용 지원, 판로·홍보, 해외 진출, 컨설팅·교육 등)과 KAMIS 식자재 도·소매 시세를 매일 오전 9시에 정리한다. 주식회사 위솝(Wesop Co., Ltd.) 제작. 마지막 갱신 2026-12-31 09:41 (KST).
 
 ## 주요 페이지
 - [메인: 지원사업·물가 한 페이지](https://sbiz.wesop.co.kr/): 업종·지역·사업장 규모로 공고를 골라 보고 마감 임박 순으로 정렬
-- [오늘 식자재 시세 2026.12.29](https://sbiz.wesop.co.kr/prices.html): 332개 품목 도·소매 가격, 1주 전·평년 대비, AI 인사이트
+- [오늘 식자재 시세 2026.12.30](https://sbiz.wesop.co.kr/prices.html): 332개 품목 도·소매 가격, 1주 전·평년 대비, AI 인사이트
 - [사이트맵](https://sbiz.wesop.co.kr/sitemap.xml)
 
-## 지금 접수 중인 소상공인 지원사업 (102건, 마감 임박 순)
-- [2027년 신성장 분야 혁신기업 육성 참여기업 모집](https://sbiz.wesop.co.kr/p/new-growth-innovators-2027.html): 중소벤처기업진흥공단 · 신청 2026.12.07 ~ 2026.12.30 · 전문 컨설팅 + 사업화·금융·수출·인력·R&D·투자 지원사업 연계
-- [2027년 H-E-B Central Market 유통망 입점 지원 사업](https://sbiz.wesop.co.kr/p/heb-central-market-128422.html): 한국농수산식품유통공사 · 신청 2026.12.15 ~ 2026.12.30 · 미국 H-E-B Central Market 1:1 상담 + 현지 유통망 행사 참가
-- [노원구 청년가게 2호점 및 16호점 카페 청년창업자 모집 재공고](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128490.html): 노원구 · 신청 2026.12.16 ~ 2026.12.30 · 카페 장비가 갖춰진 점포 입점, 시설 사용료 50% 감면, 기본형 간판 설치 50% 지원
+## 지금 접수 중인 소상공인 지원사업 (101건, 마감 임박 순)
 - [2027년 미국 Central Market(H-E-B) 입점 지원 사업](https://sbiz.wesop.co.kr/p/central-market-heb.html): 대한무역투자진흥공사 · 신청 2026.12.01 ~ 2026.12.31 · 미국 H-E-B 바이어 상담·판촉 행사·정식 입점 지원
 - [부산시 소상공인 에너지바우처 (신청기간 연장)](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128377.html): 부산광역시 · 신청 2026.09.28 ~ 2026.12.31 · 동백전 정책지원금 20만원
 - [예천군 2027년 소상공인 경영안정 지원사업](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128355.html): 예천군 · 신청 2026.12.07 ~ 2026.12.31 · 시설개선 최대 1,500만원, 장비구입 최대 300만원
@@ -50,6 +47,7 @@
 - [2027년 로봇활용 제조혁신 지원사업](https://sbiz.wesop.co.kr/p/robot-manufacturing-128358.html): 한국로봇산업진흥원 · 신청 2026.12.11 ~ 2027.01.21 · 로봇자동화시스템 도입 + 엔지니어링·안전 컨설팅 (사업비 50%, 최대 2.5억원)
 - [2027년 친환경 냉매사용기기 교체 지원사업](https://sbiz.wesop.co.kr/p/keco-refrigerant-replace-2027.html): 한국환경공단 · 신청 2026.12.21 ~ 2027.01.22 · 친환경 냉매 기기 교체 비용의 70% (중소기업), 기기별 최대 10억원
 - [2027년 공예청년 인턴십 지원사업 참여기관 모집](https://sbiz.wesop.co.kr/p/kcdf-craft-intern-2027.html): 한국공예·디자인문화진흥원 · 신청 2026.12.22 ~ 2027.01.22 · 청년인턴 1인당 월 132만원 인건비, 세무·노무 상담
+- [포항시·경주시 2026년 소상공인 출산장려 아이보듬 사업 (추가 모집)](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128608.html): 경상북도경제진흥원 · 신청 2026.12.29 ~ 2027.03.02 · 대체인력 인건비 월 최대 200만원, 연속 6개월
 - [2026년 중소기업제품 전용판매장(면세장) 참여기업 모집](https://sbiz.wesop.co.kr/p/sme-dutyfree-shop-125997.html): 한국중소벤처기업유통원 · 신청 2026.09.01 ~ 2027.06.30 · 인천공항 정책면세점(판판듀티프리샵) 입점, 홍보·마케팅·인테리어·판매 공간과 인력 지원
 - [2026년 소상공인 정책자금 융자사업 (11월 변경 공고)](https://sbiz.wesop.co.kr/p/sbiz-policy-fund.html): 소상공인시장진흥공단 · 신청 - ~ 예산 소진 시 · 경영안정·성장기반 자금 융자, 홈플러스 피해 시 고정 2.5%
 - [2026년 중소기업 정책자금 융자계획 (11월 변경 공고)](https://sbiz.wesop.co.kr/p/sme-policy-fund.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 직접·대리 대출, 투융자, 이차보전
@@ -110,13 +108,14 @@
 - [2027년 현장실습 훈련(시니어인턴십) 참여기업 모집](https://sbiz.wesop.co.kr/p/senior-internship-2027.html): 한국노인인력개발원(에스테이트) · 신청 - ~ 예산 소진 시 · 만 60세 이상 채용 시 1인당 최대 450만원 지원
 - [2027년 중소기업 정책자금 융자계획](https://sbiz.wesop.co.kr/p/sme-policy-fund-2027.html): 중소벤처기업진흥공단 · 신청 - ~ 예산 소진 시 · 직접·대리 대출, 투융자, 이차보전
 - [경남 2026년 소상공인 상생보험(민생회복대출 안심보험) 지원 (변경)](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128548.html): 경남투자경제진흥원 · 신청 - ~ 예산 소진 시 · 1년간 무료 보험 가입 지원
+- [경남 2026년 소상공인 상생보험(소규모 음식점 화재배상책임 단체보험) 지원](https://sbiz.wesop.co.kr/p/r-PBLN_000000000128611.html): 경남투자경제진흥원 · 신청 - ~ 예산 소진 시 · 화재배상책임 단체보험 1년간 무료 가입
 
 ## 지역별 공고 (요약)
-- [2026년 실감형 인터랙티브 게임 제작지원 및 실증 사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128483): 부산 · 부산정보산업진흥원 · 2026.12.15 ~ 2026.12.30
 - [경주시 2026년 2차 청년 新골든 창업특구 조성사업 6차년도 청년참여자(팀) 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128437): 경북 경주시 · 경주시 · 2026.12.11 ~ 2026.12.31
 - [2027년 일본 동경 국제식품박람회 참가 지원 사업 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128457): 경남 · 경남무역 · 2026.12.21 ~ 2027.01.03
 - [동구 2027년 중소기업 청년근로자 기숙사 임차비 지원사업 참여기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128453): 대구 동구 · 동구 · 2026.12.17 ~ 2027.01.04
 - [부천시 2027년 SXSW Expo(South by Southwest Expo 2027) 참가기업 추가](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128571): 경기 부천시 · 부천산업진흥원 · 2026.12.28 ~ 2027.01.04
+- [2027년 서울리빙디자인페어 참가업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128587): 경기 · 한국도자재단 · 2026.12.24 ~ 2027.01.05
 - [부천시 2027년 제28회 국제금형 및 관련산업전 (INTERMOLD KOREA 2027) 참가기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128312): 경기 부천시 · 부천산업진흥원 · 2026.12.08 ~ 2027.01.06
 - [2027년 전북 지역특화형(농ㆍ식품기업) 스마트공장 구축지원 사업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128284): 전북 · 전북테크노파크 · 2026.12.07 ~ 2027.01.06
 - [진도군 2027년 진도아리랑 농수산물 택배비 지원사업 신청](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128509): 전남광주 진도군 · 진도군 · 2026.12.21 ~ 2027.01.06
@@ -130,6 +129,7 @@
 - [2027년 1차 서울어워드 우수제품](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128472): 서울 · 서울경제진흥원 · 2026.12.21 ~ 2027.01.15
 - [2027년 맞춤형 매력 일자리사업 협약기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128562): 서울ㆍ경기ㆍ인천 · 한국기술사업화협회 · 2026.12.28 ~ 2027.01.15
 - [2027년 농식품기업 마케팅 지원사업 참여기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128579): 전북 · 전북바이오융합산업진흥원 · 2026.12.28 ~ 2027.01.21
+- [2027년 중국 청도 농수산식품 수출상담회 참가업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128616): 경남 · 경남무역 · 2026.12.31 ~ 2027.01.22
 - [2026년 2차 디자인어워드(해외) 출품지원 참여기업](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128446): 강원 · 강원디자인진흥원 · 2026.12.14 ~ 2027.01.28
 - [남양주시 2027년 서울국제식품산업대전 참가 업체](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128461): 경기 남양주시 · 남양주시 · 2027.01.08 ~ 2027.02.28
 - [태백시 청년 창업자 DB 및 홍보 운영 참여 기업 모집 공고(태백청년센터)](https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128302): 강원 태백시 · 강원특별자치도경제진흥원 · 2026.12.07 ~ 2027.10.29
